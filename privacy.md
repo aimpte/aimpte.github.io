@@ -5,7 +5,7 @@ permalink: /privacy
 
 # AimPTE — Privacy Policy
 
-Last updated: 15 December 2026
+Last updated: 16 December 2026
 
 ## Who we are
 
@@ -28,7 +28,7 @@ The app has no account, no sign-in and no cloud database. Only these are sent:
 
 ## Usage statistics and crash reports
 
-To see which screens and steps work and where the app fails, the app can send usage statistics (Google Analytics for Firebase) and crash reports (Firebase Crashlytics). What is sent: which screens you open, events such as "question opened", "question scored", "mock finished", "microphone permission denied", numbers such as a score band or time spent, the app and content version, device model and OS version, and an app-instance id. Never your answers, recordings, essays, transcripts, e-mail address or name; crash messages are cleaned of quoted text, file paths and e-mail addresses. No advertising id is collected and the data is not linked to your identity.
+To see which screens and steps work and where the app fails, the app can send usage statistics (Google Analytics for Firebase) and crash reports (Firebase Crashlytics). What is sent: which screens you open, events such as "question opened", "question scored", "mock finished", "microphone permission denied", numbers such as a score band or time spent, the app and content version, device model and OS version, and an app-instance id. Never your answers, recordings, essays, transcripts, e-mail address or name; crash messages are cleaned of quoted text, file paths and e-mail addresses. No advertising id is collected and the data is not linked to your identity. Google may derive an approximate location (country or region) from the IP address; the IP address itself is not stored by us.
 
 **"I saw this in my exam" reports** are part of the usage statistics: the question id and the test date (as the number of days before the report), with the task type and test type. No note or other free text is sent.
 
@@ -38,7 +38,7 @@ Support is by e-mail. Contact support in the app opens your own e-mail app with 
 
 ## Purchases
 
-Purchases are processed by Apple (App Store) or Google (Google Play). We use **RevenueCat** to check which subscriptions you own; RevenueCat receives the app's anonymous purchase id and the store receipt. We never see your payment card details.
+Purchases are processed by Apple (App Store) or Google (Google Play). We use **RevenueCat** to check which subscriptions you own; RevenueCat receives the app's anonymous purchase id and the store receipt. On iPhone and iPad, RevenueCat also receives Apple's ad-attribution token (AdServices), which tells whether the install came from an Apple Ads campaign. It does not identify you and is not used for tracking. We never see your payment card details.
 
 ## What we do not do
 
@@ -51,7 +51,7 @@ Purchases are processed by Apple (App Store) or Google (Google Play). We use **R
 | Service | Purpose | Data |
 |---|---|---|
 | Google Analytics for Firebase, Firebase Crashlytics | usage statistics, crash reports | as listed above |
-| RevenueCat | purchase status | anonymous purchase id, store receipt data |
+| RevenueCat | purchase status, Apple Ads attribution (iOS) | anonymous purchase id, store receipt data, AdServices attribution token |
 | Apple / Google | payments | handled under their own policies |
 | Hugging Face and GitHub (mirror) | one-time download of the offline speech model | standard web request (IP address) only |
 
