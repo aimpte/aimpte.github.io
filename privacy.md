@@ -5,7 +5,7 @@ permalink: /privacy
 
 # AimPTE — Privacy Policy
 
-Last updated: 14 December 2026
+Last updated: 15 December 2026
 
 ## Who we are
 
@@ -16,26 +16,29 @@ AimPTE is an independent practice app for the PTE Academic and PTE Core tests. I
 ## What the app processes on your device only
 
 - **Your voice recordings.** Speaking answers are recorded to your device and scored on your device by an offline speech recogniser. Recordings are **not uploaded**. You can delete them with Settings › Account › Delete my data, or by deleting the app.
-- **Your written answers, scores, study plan, vocabulary and drill progress.** Stored in the app's local database.
+- **Your written answers, scores, study plan, vocabulary, drill progress and profile settings** (exam type, target score, exam date). Stored in the app's local database. There is no cloud backup or sync.
 - **Microphone level checks** (Me › Check microphone) are analysed on the device and not stored except for a noise-floor number.
 
-## What is sent to our servers (Google Firebase, free tier)
+## What leaves your device
 
-Only when Firebase is configured and you are online:
+The app has no account, no sign-in and no cloud database. Only these are sent:
 
-- **An account identifier.** On first launch the app creates an anonymous account (a random id). The app has no sign-in. To use a subscription on a new phone, tap Restore Purchases with the same Apple or Google account.
-- **Progress backup**: daily totals per task type and per-question progress (scores, dates). Not your recordings, not your essay texts.
-- **Profile settings**: exam type, target score, exam date, app version, platform, language.
-- **Support tickets** you send (your message, the category and technical diagnostics you can see before sending) and **"I saw this in my exam" reports** (question id, test date, test type, optional note).
-- **Purchase status** (whether Pro is active and until when), mirrored from RevenueCat.
+- **Usage statistics and crash reports**, described below.
+- **Purchase checks** with RevenueCat, described under Purchases. To use a subscription on a new phone, tap Restore Purchases with the same Apple or Google account.
 
 ## Usage statistics and crash reports
 
 To see which screens and steps work and where the app fails, the app can send usage statistics (Google Analytics for Firebase) and crash reports (Firebase Crashlytics). What is sent: which screens you open, events such as "question opened", "question scored", "mock finished", "microphone permission denied", numbers such as a score band or time spent, the app and content version, device model and OS version, and an app-instance id. Never your answers, recordings, essays, transcripts, e-mail address or name; crash messages are cleaned of quoted text, file paths and e-mail addresses. No advertising id is collected and the data is not linked to your identity.
 
+**"I saw this in my exam" reports** are part of the usage statistics: the question id and the test date (as the number of days before the report), with the task type and test type. No note or other free text is sent.
+
+## Support
+
+Support is by e-mail. Contact support in the app opens your own e-mail app with your message and, if you leave it on, a short block of technical details (app version, build, system, device model, content version) that you can read before sending. We receive the e-mail, and your e-mail address, only if you send it, and use them only to answer you.
+
 ## Purchases
 
-Purchases are processed by Apple (App Store) or Google (Google Play). We use **RevenueCat** to check which subscriptions you own; RevenueCat receives the app's account id and the store receipt. We never see your payment card details.
+Purchases are processed by Apple (App Store) or Google (Google Play). We use **RevenueCat** to check which subscriptions you own; RevenueCat receives the app's anonymous purchase id and the store receipt. We never see your payment card details.
 
 ## What we do not do
 
@@ -47,15 +50,14 @@ Purchases are processed by Apple (App Store) or Google (Google Play). We use **R
 
 | Service | Purpose | Data |
 |---|---|---|
-| Google Firebase (Authentication, Cloud Firestore) | account id, backup, tickets | as listed above |
 | Google Analytics for Firebase, Firebase Crashlytics | usage statistics, crash reports | as listed above |
-| RevenueCat | purchase status | account id, store receipt data |
+| RevenueCat | purchase status | anonymous purchase id, store receipt data |
 | Apple / Google | payments | handled under their own policies |
 | Hugging Face and GitHub (mirror) | one-time download of the offline speech model | standard web request (IP address) only |
 
 ## Retention and deletion
 
-Backup data stays until you delete it. Settings › Account › **Delete my data** removes the cloud backup, the account and everything stored on the device. Support tickets are kept for up to 12 months to answer follow-ups. To ask for a copy or deletion by e-mail, write to ucnllc@gmail.com.
+Data on your device stays until you delete it. Settings › Account › **Delete my data** deletes everything the app stores on the device (answers, recordings, scores, plan, settings) and resets the analytics app-instance id, so later usage statistics are not linked to earlier ones. Deleting the app also removes the data on the device. Purchases stay with your Apple or Google account. Support e-mails are kept for up to 12 months to answer follow-ups. For questions about usage statistics already collected or about a support e-mail, write to ucnllc@gmail.com.
 
 ## Children
 

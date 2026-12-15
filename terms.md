@@ -5,7 +5,7 @@ permalink: /terms
 
 # AimPTE — Terms of Use
 
-Last updated: 14 December 2026
+Last updated: 15 December 2026
 
 On the App Store, Apple's standard licensed application end user licence agreement (EULA) also applies unless you provide your own.
 
@@ -24,11 +24,11 @@ Scores, ranges and feedback are produced automatically on your device by our own
 - A subscription **renews automatically** unless you cancel it at least 24 hours before the end of the current period. Your account is charged for the renewal within 24 hours before the period ends, at the same price unless you were told of a change.
 - You can manage or cancel the subscription any time in your App Store or Google Play account settings. Cancelling stops the next renewal; Pro stays active until the end of the period you paid for.
 - If a free trial is offered, any unused part of it ends when you buy a subscription.
-- Payments, refunds and cancellations are handled by Apple or Google under their policies. Use "Restore purchases" or sign in with the same account to get Pro back on a new device.
+- Payments, refunds and cancellations are handled by Apple or Google under their policies. Use "Restore purchases" with the same store account to get Pro back on a new device.
 
 ## 4. Your content
 
-Your recordings and answers stay yours. You allow us to store the backup data described in the Privacy Policy so the app can work. Support messages may be used to answer you and improve the app.
+Your recordings and answers stay yours and stay on your device; the app has no cloud backup. Support e-mails you send may be used to answer you and improve the app.
 
 ## 5. Acceptable use
 
